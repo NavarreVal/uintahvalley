@@ -735,6 +735,16 @@ h3,
   font-weight: 600;
 }
 
+.price-unit {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.cart-table td.price {
+  font-weight: 700;
+}
+
 /* Interior */
 
 .page-hero {

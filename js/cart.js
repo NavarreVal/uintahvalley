@@ -217,6 +217,13 @@
     return money(product.price);
   }
 
+  function unitPriceHtml(product) {
+    if (product.line === "dons-reserve") {
+      return money(product.price) + ' <span class="price-unit">per ' + escapeHtml(product.size) + " bottle</span>";
+    }
+    return money(product.price);
+  }
+
   function addItem(id, qty) {
     const product = PRODUCTS[id];
     if (!isAvailable(product)) {
@@ -334,7 +341,7 @@
         '</picture>' +
         "<h3>" + escapeHtml(product.name + " · " + product.size) + "</h3>" +
         "<p>" + escapeHtml(pick.blurb) + "</p>" +
-        '<p class="price">' + unitPrice(product) + '</p>' +
+        '<p class="price">' + unitPriceHtml(product) + '</p>' +
         addSlotHtml(pick.id) +
         "</article>"
       );
@@ -389,7 +396,7 @@
         "<tr>" +
         "<td>" + product.name +
         "<div class='fine'><span class='pill'>Don's Reserve</span> " + product.size + "</div></td>" +
-        "<td>" + unitPrice(product) + "</td>" +
+        "<td" + (product.line === "dons-reserve" ? ' class="price"' : "") + ">" + unitPriceHtml(product) + "</td>" +
         "<td><input data-qty='" + product.id + "' type='number' min='1' max='99' value='" + item.qty + "' aria-label='Quantity for " + product.name + "'></td>" +
         "<td>" + money(product.price * item.qty) + "</td>" +
         "<td><button class='btn' type='button' data-remove='" + product.id + "'>Remove</button></td>" +
