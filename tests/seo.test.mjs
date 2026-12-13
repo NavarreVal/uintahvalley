@@ -305,7 +305,7 @@ test("terms gathers the existing request wording and stays generic", function ()
     assert.equal(page.includes(line), true, line);
   });
   const visible = page.replace(/<!--[\s\S]*?-->/g, "");
-  ["Don's Reserve", "mainline", "Pure Vanilla", "Madagascar", "Tahitian", "Dented Brick", "Five Wives", "Barbarosi", "Gift Box"].forEach(function (name) {
+  ["Don's Reserve", "mainline", "Pure Vanilla", "Madagascar", "Tahitian", "Dented Brick", "Five Wives", "Barbarossa", "Gift Box"].forEach(function (name) {
     assert.equal(visible.includes(name), false, name);
   });
   assert.equal(visible.includes("anyways"), false);

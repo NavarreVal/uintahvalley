@@ -99,9 +99,9 @@
       line: "dons-reserve",
       available: true
     },
-    "dons-tahitian-barbarosi": {
-      id: "dons-tahitian-barbarosi",
-      name: "Tahitian Barbarosi Spiced Rum",
+    "dons-tahitian-barbarossa": {
+      id: "dons-tahitian-barbarossa",
+      name: "Tahitian Barbarossa Spiced Rum",
       size: "125 ml",
       price: 40,
       line: "dons-reserve",
@@ -128,20 +128,20 @@
       blurb: "All Natural. Don's Reserve collaboration — Madagascar beans in Dented Brick craft rum."
     },
     {
-      id: "dons-tahitian-barbarosi",
-      image: "assets/product-dons-tahitian-barbarosi.jpg",
-      webp: "assets/product-dons-tahitian-barbarosi.webp",
+      id: "dons-tahitian-barbarossa",
+      image: "assets/product-dons-tahitian-barbarossa.jpg",
+      webp: "assets/product-dons-tahitian-barbarossa.webp",
       width: 1536,
       height: 1536,
-      alt: "Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarosi Spiced Rum, tied with twine",
-      blurb: "All Natural. Don's Reserve collaboration — Tahitian vanilla in Barbarosi spiced rum."
+      alt: "Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarossa Spiced Rum, tied with twine",
+      blurb: "All Natural. Don's Reserve collaboration — Tahitian vanilla in Barbarossa spiced rum."
     },
     {
       id: "dons-tahiti-five-wives",
       image: "assets/product-dons-tahiti-five-wives.jpg",
       webp: "assets/product-dons-tahiti-five-wives.webp",
-      width: 1600,
-      height: 1600,
+      width: 1536,
+      height: 1536,
       alt: "Group of 125 ml bottles labeled All Natural vanilla, Tahiti beans and Five Wives Vodka, tied with twine",
       blurb: "All Natural. Don's Reserve collaboration — Tahiti beans in Five Wives vodka."
     }
@@ -208,6 +208,13 @@
 
   function lineLabel(product) {
     return product.line === "dons-reserve" ? "Don's Reserve" : "Uintah Valley";
+  }
+
+  function unitPrice(product) {
+    if (product.line === "dons-reserve") {
+      return money(product.price) + " per " + product.size + " bottle";
+    }
+    return money(product.price);
   }
 
   function addItem(id, qty) {
@@ -327,7 +334,7 @@
         '</picture>' +
         "<h3>" + escapeHtml(product.name + " · " + product.size) + "</h3>" +
         "<p>" + escapeHtml(pick.blurb) + "</p>" +
-        '<p class="price">' + money(product.price) + ' <span class="provisional">Provisional</span></p>' +
+        '<p class="price">' + unitPrice(product) + '</p>' +
         addSlotHtml(pick.id) +
         "</article>"
       );
@@ -382,7 +389,7 @@
         "<tr>" +
         "<td>" + product.name +
         "<div class='fine'><span class='pill'>Don's Reserve</span> " + product.size + "</div></td>" +
-        "<td>" + money(product.price) + "</td>" +
+        "<td>" + unitPrice(product) + "</td>" +
         "<td><input data-qty='" + product.id + "' type='number' min='1' max='99' value='" + item.qty + "' aria-label='Quantity for " + product.name + "'></td>" +
         "<td>" + money(product.price * item.qty) + "</td>" +
         "<td><button class='btn' type='button' data-remove='" + product.id + "'>Remove</button></td>" +
@@ -433,7 +440,7 @@
       lines.push(
         "- [" + lineLabel(product) + "] " + product.name + " · " + product.size +
         " × " + item.qty +
-        "  (" + money(product.price) + " each, provisional)"
+        "  (" + (product.line === "dons-reserve" ? unitPrice(product) : money(product.price) + " each, provisional") + ")"
       );
     });
     lines.push("Provisional subtotal: " + money(cartTotal(cart)));

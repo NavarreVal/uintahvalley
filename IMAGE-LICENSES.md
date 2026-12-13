@@ -20,8 +20,8 @@ Internal log of every image in `/assets`. This file is not linked from the site.
 | product-dons-madagascar-dented-brick.webp | Group of 125 ml bottles labeled All Natural vanilla, Madagascar beans and Dented Brick Craft Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
 | product-dons-tahiti-five-wives.jpg | Group of 125 ml bottles labeled All Natural vanilla, Tahiti beans and Five Wives Vodka, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
 | product-dons-tahiti-five-wives.webp | Group of 125 ml bottles labeled All Natural vanilla, Tahiti beans and Five Wives Vodka, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
-| product-dons-tahitian-barbarosi.jpg | Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarosi Spiced Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
-| product-dons-tahitian-barbarosi.webp | Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarosi Spiced Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
+| product-dons-tahitian-barbarossa.jpg | Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarossa Spiced Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
+| product-dons-tahitian-barbarossa.webp | Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarossa Spiced Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
 | product-mainline-1oz.jpg | Jar and three labeled bottles of Uintah Valley Pure Vanilla Extract | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-12 |
 | product-mainline-3oz.jpg | Three 1 fl oz bottles of Uintah Valley Pure Vanilla Extract | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-12 |
 

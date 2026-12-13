@@ -38,8 +38,8 @@ const PRODUCTS = {
     price: 40,
     line: "Don's Reserve"
   },
-  "dons-tahitian-barbarosi": {
-    name: "Tahitian Barbarosi Spiced Rum",
+  "dons-tahitian-barbarossa": {
+    name: "Tahitian Barbarossa Spiced Rum",
     size: "125 ml",
     price: 40,
     line: "Don's Reserve"
@@ -350,6 +350,13 @@ function money(n) {
   return "$" + Number(n).toFixed(2).replace(/\.00$/, "");
 }
 
+function unitPriceNote(product) {
+  if (product.line === "Don's Reserve") {
+    return money(product.price) + " per " + product.size + " bottle";
+  }
+  return money(product.price) + " each, provisional";
+}
+
 function parseQty(value) {
   let qty = value;
   if (typeof qty === "string" && /^[1-9][0-9]?$/.test(qty)) qty = Number(qty);
@@ -394,7 +401,7 @@ function formatRequestList(items) {
     lines.push(
       "- [" + product.line + "] " + product.name + " · " + product.size +
       " × " + item.qty +
-      "  (" + money(product.price) + " each, provisional)"
+      "  (" + unitPriceNote(product) + ")"
     );
   }
   lines.push("Provisional subtotal: " + money(subtotal));

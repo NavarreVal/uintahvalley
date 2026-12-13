@@ -118,7 +118,7 @@ test("add confirmation, empty picks, and sent summary stay in the cart script", 
   assert.match(cart, /data-cart-root/);
   assert.match(cart, /data-request-status/);
   assert.match(cart, /Request sent\. We will reply by email\./);
-  ["dons-madagascar-dented-brick", "dons-tahitian-barbarosi", "dons-tahiti-five-wives"].forEach(function (id) {
+  ["dons-madagascar-dented-brick", "dons-tahitian-barbarossa", "dons-tahiti-five-wives"].forEach(function (id) {
     assert.equal(cart.includes(id), true, id);
   });
   assert.equal(cart.includes("setAttribute(\"style\""), false);

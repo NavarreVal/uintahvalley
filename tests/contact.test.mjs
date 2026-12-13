@@ -589,7 +589,7 @@ test("a valid Turnstile token sends the owner email and a fixed visitor template
       name: "Ada",
       email: "guest@uintahvalley.test",
       notes: "Please call me about the Tahitian bottle",
-      requestList: [{ id: "dons-tahitian-barbarosi", qty: 1 }],
+      requestList: [{ id: "dons-tahitian-barbarossa", qty: 1 }],
       "cf-turnstile-response": "token-ok"
     }, turnstileEnv(), { "CF-Connecting-IP": "203.0.113.5" }));
     assert.equal(res.status, 200);
@@ -603,7 +603,7 @@ test("a valid Turnstile token sends the owner email and a fixed visitor template
     assert.equal(messages.length, 2);
     assert.deepEqual(messages[0].to, ["hello@uintahvalley.com"]);
     assert.match(messages[0].text, /Please call me about the Tahitian bottle/);
-    assert.match(messages[0].text, /Tahitian Barbarosi Spiced Rum/);
+    assert.match(messages[0].text, /Tahitian Barbarossa Spiced Rum/);
     assert.equal(messages[0].subject.includes("\n"), false);
     assert.deepEqual(messages[1].to, ["guest@uintahvalley.test"]);
     assert.equal(messages[1].subject, "Thanks for contacting Uintah Valley");
