@@ -16,9 +16,12 @@ Internal log of every image in `/assets`. This file is not linked from the site.
 | logo-color.png | Official color mark, PNG fallback | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-10 |
 | logo-color.svg | Official color mark | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-10 |
 | logo-square.png | Square color logo used as a large icon and social image | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-10 |
-| product-dons-madagascar-dented-brick.jpg | All Natural bottle: Vanilla Madagascar Beans, Dented Brick Craft Rum | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-12 |
-| product-dons-tahiti-five-wives.jpg | All Natural bottle: Vanilla Tahiti Beans, Five Wives Vodka | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-12 |
-| product-dons-tahitian-barbarosi.jpg | All Natural bottle: Vanilla Tahitian Barbarosi Spiced Rum | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-12 |
+| product-dons-madagascar-dented-brick.jpg | Group of 125 ml bottles labeled All Natural vanilla, Madagascar beans and Dented Brick Craft Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
+| product-dons-madagascar-dented-brick.webp | Group of 125 ml bottles labeled All Natural vanilla, Madagascar beans and Dented Brick Craft Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
+| product-dons-tahiti-five-wives.jpg | Group of 125 ml bottles labeled All Natural vanilla, Tahiti beans and Five Wives Vodka, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
+| product-dons-tahiti-five-wives.webp | Group of 125 ml bottles labeled All Natural vanilla, Tahiti beans and Five Wives Vodka, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
+| product-dons-tahitian-barbarosi.jpg | Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarosi Spiced Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
+| product-dons-tahitian-barbarosi.webp | Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarosi Spiced Rum, tied with twine | Uintah Valley LLC | Uintah Valley LLC original | 2026-12-13 |
 | product-mainline-1oz.jpg | Jar and three labeled bottles of Uintah Valley Pure Vanilla Extract | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-12 |
 | product-mainline-3oz.jpg | Three 1 fl oz bottles of Uintah Valley Pure Vanilla Extract | Uintah Valley LLC | Uintah Valley LLC original | 2026-09-12 |
 

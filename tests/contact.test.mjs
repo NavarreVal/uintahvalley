@@ -25,7 +25,7 @@ test("accepts empty notes when request items are present and rebuilds the list f
   assert.equal(result.error, undefined);
   assert.equal(result.subject, "Uintah Valley request list from guest@uintahvalley.test");
   assert.match(result.text, /Email: guest@uintahvalley.test/);
-  assert.match(result.text, /Madagascar Beans · Dented Brick Craft Rum · 4 oz × 2/);
+  assert.match(result.text, /Madagascar Beans · Dented Brick Craft Rum · 125 ml × 2/);
   assert.match(result.text, /Provisional subtotal: \$80/);
   assert.equal(result.text.includes("WIRE FRAUD"), false);
   assert.equal(result.text.includes("evil.example"), false);

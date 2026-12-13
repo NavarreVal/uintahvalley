@@ -673,6 +673,10 @@ h3,
   flex-shrink: 0;
 }
 
+.product-card picture {
+  display: block;
+}
+
 .product-photo {
   width: 100%;
   aspect-ratio: 1;

@@ -34,19 +34,19 @@ const PRODUCTS = {
   },
   "dons-madagascar-dented-brick": {
     name: "Madagascar Beans · Dented Brick Craft Rum",
-    size: "4 oz",
+    size: "125 ml",
     price: 40,
     line: "Don's Reserve"
   },
   "dons-tahitian-barbarosi": {
     name: "Tahitian Barbarosi Spiced Rum",
-    size: "4 oz",
+    size: "125 ml",
     price: 40,
     line: "Don's Reserve"
   },
   "dons-tahiti-five-wives": {
     name: "Tahiti Beans · Five Wives Vodka",
-    size: "4 oz",
+    size: "125 ml",
     price: 40,
     line: "Don's Reserve"
   }

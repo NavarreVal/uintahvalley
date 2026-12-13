@@ -94,7 +94,7 @@
     "dons-madagascar-dented-brick": {
       id: "dons-madagascar-dented-brick",
       name: "Madagascar Beans · Dented Brick Craft Rum",
-      size: "4 oz",
+      size: "125 ml",
       price: 40,
       line: "dons-reserve",
       available: true
@@ -102,7 +102,7 @@
     "dons-tahitian-barbarosi": {
       id: "dons-tahitian-barbarosi",
       name: "Tahitian Barbarosi Spiced Rum",
-      size: "4 oz",
+      size: "125 ml",
       price: 40,
       line: "dons-reserve",
       available: true
@@ -110,7 +110,7 @@
     "dons-tahiti-five-wives": {
       id: "dons-tahiti-five-wives",
       name: "Tahiti Beans · Five Wives Vodka",
-      size: "4 oz",
+      size: "125 ml",
       price: 40,
       line: "dons-reserve",
       available: true
@@ -121,19 +121,28 @@
     {
       id: "dons-madagascar-dented-brick",
       image: "assets/product-dons-madagascar-dented-brick.jpg",
-      alt: "All Natural bottle: Vanilla Madagascar Beans, Dented Brick Craft Rum",
+      webp: "assets/product-dons-madagascar-dented-brick.webp",
+      width: 1536,
+      height: 1536,
+      alt: "Group of 125 ml bottles labeled All Natural vanilla, Madagascar beans and Dented Brick Craft Rum, tied with twine",
       blurb: "All Natural. Don's Reserve collaboration — Madagascar beans in Dented Brick craft rum."
     },
     {
       id: "dons-tahitian-barbarosi",
       image: "assets/product-dons-tahitian-barbarosi.jpg",
-      alt: "All Natural bottle: Vanilla Tahitian Barbarosi Spiced Rum",
+      webp: "assets/product-dons-tahitian-barbarosi.webp",
+      width: 1536,
+      height: 1536,
+      alt: "Group of 125 ml bottles labeled All Natural vanilla, Tahitian Barbarosi Spiced Rum, tied with twine",
       blurb: "All Natural. Don's Reserve collaboration — Tahitian vanilla in Barbarosi spiced rum."
     },
     {
       id: "dons-tahiti-five-wives",
       image: "assets/product-dons-tahiti-five-wives.jpg",
-      alt: "All Natural bottle: Vanilla Tahiti Beans, Five Wives Vodka",
+      webp: "assets/product-dons-tahiti-five-wives.webp",
+      width: 1600,
+      height: 1600,
+      alt: "Group of 125 ml bottles labeled All Natural vanilla, Tahiti beans and Five Wives Vodka, tied with twine",
       blurb: "All Natural. Don's Reserve collaboration — Tahiti beans in Five Wives vodka."
     }
   ];
@@ -312,7 +321,10 @@
       const product = PRODUCTS[pick.id];
       return (
         '<article class="product-card spotlight-card">' +
-        '<img class="product-photo" src="' + escapeHtml(pick.image) + '" width="1400" height="1050" alt="' + escapeHtml(pick.alt) + '">' +
+        '<picture>' +
+        '<source srcset="' + escapeHtml(pick.webp) + '" type="image/webp">' +
+        '<img class="product-photo" src="' + escapeHtml(pick.image) + '" width="' + pick.width + '" height="' + pick.height + '" alt="' + escapeHtml(pick.alt) + '">' +
+        '</picture>' +
         "<h3>" + escapeHtml(product.name + " · " + product.size) + "</h3>" +
         "<p>" + escapeHtml(pick.blurb) + "</p>" +
         '<p class="price">' + money(product.price) + ' <span class="provisional">Provisional</span></p>' +
