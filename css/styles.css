@@ -673,6 +673,10 @@ h3,
   flex-shrink: 0;
 }
 
+.product-card picture {
+  display: block;
+}
+
 .product-photo {
   width: 100%;
   aspect-ratio: 1;
@@ -729,6 +733,16 @@ h3,
   color: var(--muted);
   font-size: 0.78rem;
   font-weight: 600;
+}
+
+.price-unit {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 400;
+}
+
+.cart-table td.price {
+  font-weight: 700;
 }
 
 /* Interior */
